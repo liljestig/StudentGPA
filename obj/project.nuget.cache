@@ -1,0 +1,53 @@
+{
+  "version": 2,
+  "dgSpecHash": "dszB6YTV/+o=",
+  "success": false,
+  "projectFilePath": "C:\\Users\\dan\\source\\repos\\StudentGPA\\StudentGPA.csproj",
+  "expectedPackageFiles": [],
+  "logs": [
+    {
+      "code": "NU1101",
+      "level": "Error",
+      "message": "Unable to find package Microsoft.NETCore.App.Ref. No packages exist with this id in source(s): Microsoft Visual Studio Offline Packages",
+      "projectPath": "C:\\Users\\dan\\source\\repos\\StudentGPA\\StudentGPA.csproj",
+      "filePath": "C:\\Users\\dan\\source\\repos\\StudentGPA\\StudentGPA.csproj",
+      "libraryId": "Microsoft.NETCore.App.Ref",
+      "targetGraphs": [
+        "net8.0"
+      ]
+    },
+    {
+      "code": "NU1101",
+      "level": "Error",
+      "message": "Unable to find package Microsoft.WindowsDesktop.App.Ref. No packages exist with this id in source(s): Microsoft Visual Studio Offline Packages",
+      "projectPath": "C:\\Users\\dan\\source\\repos\\StudentGPA\\StudentGPA.csproj",
+      "filePath": "C:\\Users\\dan\\source\\repos\\StudentGPA\\StudentGPA.csproj",
+      "libraryId": "Microsoft.WindowsDesktop.App.Ref",
+      "targetGraphs": [
+        "net8.0"
+      ]
+    },
+    {
+      "code": "NU1101",
+      "level": "Error",
+      "message": "Unable to find package Microsoft.AspNetCore.App.Ref. No packages exist with this id in source(s): Microsoft Visual Studio Offline Packages",
+      "projectPath": "C:\\Users\\dan\\source\\repos\\StudentGPA\\StudentGPA.csproj",
+      "filePath": "C:\\Users\\dan\\source\\repos\\StudentGPA\\StudentGPA.csproj",
+      "libraryId": "Microsoft.AspNetCore.App.Ref",
+      "targetGraphs": [
+        "net8.0"
+      ]
+    },
+    {
+      "code": "NU1101",
+      "level": "Error",
+      "message": "Unable to find package Microsoft.NETCore.App.Host.win-x64. No packages exist with this id in source(s): Microsoft Visual Studio Offline Packages",
+      "projectPath": "C:\\Users\\dan\\source\\repos\\StudentGPA\\StudentGPA.csproj",
+      "filePath": "C:\\Users\\dan\\source\\repos\\StudentGPA\\StudentGPA.csproj",
+      "libraryId": "Microsoft.NETCore.App.Host.win-x64",
+      "targetGraphs": [
+        "net8.0"
+      ]
+    }
+  ]
+}

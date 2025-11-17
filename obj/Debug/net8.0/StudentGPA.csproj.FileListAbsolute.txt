@@ -1,0 +1,14 @@
+C:\Users\dan\source\repos\StudentGPA\bin\Debug\net8.0\StudentGPA.exe
+C:\Users\dan\source\repos\StudentGPA\bin\Debug\net8.0\StudentGPA.deps.json
+C:\Users\dan\source\repos\StudentGPA\bin\Debug\net8.0\StudentGPA.runtimeconfig.json
+C:\Users\dan\source\repos\StudentGPA\bin\Debug\net8.0\StudentGPA.dll
+C:\Users\dan\source\repos\StudentGPA\bin\Debug\net8.0\StudentGPA.pdb
+C:\Users\dan\source\repos\StudentGPA\obj\Debug\net8.0\StudentGPA.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dan\source\repos\StudentGPA\obj\Debug\net8.0\StudentGPA.AssemblyInfoInputs.cache
+C:\Users\dan\source\repos\StudentGPA\obj\Debug\net8.0\StudentGPA.AssemblyInfo.cs
+C:\Users\dan\source\repos\StudentGPA\obj\Debug\net8.0\StudentGPA.csproj.CoreCompileInputs.cache
+C:\Users\dan\source\repos\StudentGPA\obj\Debug\net8.0\StudentGPA.dll
+C:\Users\dan\source\repos\StudentGPA\obj\Debug\net8.0\refint\StudentGPA.dll
+C:\Users\dan\source\repos\StudentGPA\obj\Debug\net8.0\StudentGPA.pdb
+C:\Users\dan\source\repos\StudentGPA\obj\Debug\net8.0\StudentGPA.genruntimeconfig.cache
+C:\Users\dan\source\repos\StudentGPA\obj\Debug\net8.0\ref\StudentGPA.dll
